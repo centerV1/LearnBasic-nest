@@ -1,0 +1,45 @@
+###
+POST http://localhost:3000/auth/signup 
+content-type: application/json
+
+{
+    "email": "centerss@gmass.cos",
+    "password": "123"
+}
+###
+
+POST http://localhost:3000/auth/signin
+content-type: application/json
+
+{
+    "email": "centerss@gmass.cos",
+    "password": "123"
+}
+
+###
+GET http://localhost:3000/auth/
+
+###
+
+GET http://localhost:3000/auth?email=center@gmail.com
+
+###
+DELETE  http://localhost:3000/auth/8
+
+
+###
+PATCH  http://localhost:3000/auth/5
+content-type: application/json
+
+{
+    "email": "gg@f.com",
+    "password": "centerv123@gmail.com"
+}
+
+###
+
+GET http://localhost:3000/auth/whoami/
+
+###
+
+Post http://localhost:3000/auth/signout
